@@ -1071,8 +1071,9 @@ auto CStatusEffectContainer::ApplyBardEffect(CStatusEffect* PStatusEffect, uint8
     // if targ has <2 of your songs on, then just apply
     // if targ has 2 of your songs, remove oldest one and apply this one.
 
-    uint8          numOfEffects = 0;
-    CStatusEffect* oldestSong   = nullptr;
+    uint8          numOfEffects    = 0;
+    bool           replacedOwnSong = false;
+    CStatusEffect* oldestSong      = nullptr;
     for (const auto& ExistingStatusEffect : m_StatusEffectSet)
     {
         if (ExistingStatusEffect->GetStatusID() >= xi::StatusEffect::Requiem && ExistingStatusEffect->GetStatusID() <= xi::StatusEffect::Nocturne) // is an active brd effect
@@ -1082,7 +1083,15 @@ auto CStatusEffectContainer::ApplyBardEffect(CStatusEffect* PStatusEffect, uint8
                 // OVERWRITE
                 PStatusEffect->SetEffectSlot(ExistingStatusEffect->GetEffectSlot()); // use same slot as the one it replaces
                 DelStatusEffectByTier(PStatusEffect->GetStatusID(), PStatusEffect->GetTier());
+
+                if (ExistingStatusEffect->GetSubID() == PStatusEffect->GetSubID())
+                {
+                    replacedOwnSong = true;
+                }
+
+                continue;
             }
+
             if (ExistingStatusEffect->GetSubID() == PStatusEffect->GetSubID())
             { // YOUR BRD effect
                 numOfEffects++;
@@ -1095,7 +1104,7 @@ auto CStatusEffectContainer::ApplyBardEffect(CStatusEffect* PStatusEffect, uint8
         }
     }
 
-    if (numOfEffects < maxSongs)
+    if (replacedOwnSong || numOfEffects < maxSongs)
     {
         if (PStatusEffect->GetEffectSlot() == 0)
         {
