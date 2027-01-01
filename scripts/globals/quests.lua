@@ -699,7 +699,7 @@ xi.quest.id =
         PROMOTION_FIRST_LIEUTENANT       = 98, -- + Converted
         PROMOTION_CAPTAIN                = 99,
         -- JP ENTRIES OR INVALID
-        SCOUTING_THE_ASHU_TALIF          = 101,
+        SCOUTING_THE_ASHU_TALIF          = 101, -- + Converted
         ROYAL_PAINTER_ESCORT             = 102,
         TARGETING_THE_CAPTAIN            = 103,
     },

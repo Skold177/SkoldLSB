@@ -29,8 +29,16 @@ zoneObject.onEventUpdate = function(player, csid, option, npc)
 end
 
 zoneObject.onEventFinish = function(player, csid, option, npc)
-    if csid == 102 then
-        player:setPos(0, 0, 0, 0, 54)
+    if csid == 3 and option == 1 then
+        npc:openDoor()
+        player:startEvent(102)
+    elseif csid == 102 then
+        local instance = player:getInstance()
+        if instance and instance:getName() == 'scouting_the_ashu_talif' then
+            player:setPos(-444.06, -4.12, -413.93, 126, xi.zone.ARRAPAGO_REEF)
+        else
+            player:setPos(0, 0, 0, 0, xi.zone.ARRAPAGO_REEF)
+        end
     end
 end
 

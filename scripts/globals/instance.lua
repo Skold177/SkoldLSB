@@ -83,10 +83,10 @@ xi.instance.lookup =
     {
         { 'the_black_coffin', { 221, 53, -6, 0, 99, 6, 0 }, { 221, 4 }, { 222, 6 } }, -- The Black Coffin (TOAU 15)
         { 'against_all_odds', { 221, 54, -9, 0, 99, 6, 0 }, { 221, 4 }, { 222, 6 } }, -- Against All Odds
+        { 'scouting_the_ashu_talif', { 221, 0, -18, 0, 99, 6, 0 }, { 221, 4 }, { 222, 6 } }, -- Scouting the Ashu Talif
         -- Testing the Waters (TOAU 34)
         -- Legacy of the Lost (TOAU 35)
         -- Assault: Royal Painter Escort
-        -- Assault: Scouting the Ashu Talif
         -- Assault: Targeting the Captain
     },
 

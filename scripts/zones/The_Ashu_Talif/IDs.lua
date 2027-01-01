@@ -25,6 +25,7 @@ zones[xi.zone.THE_ASHU_TALIF] =
         TIME_REMAINING_SECONDS        = 7430, -- Time remaining: <number> [second/seconds] (Earth time).
         FADES_INTO_NOTHINGNESS        = 7431, -- The <item> fades into nothingness...
         PARTY_FALLEN                  = 7432, -- All party members have fallen in battle. Mission failure in <number> [minute/minutes].
+        PLAYER_OBTAINS_ITEM           = 7443, -- <player> obtains <item>!
         GOWAM_DEATH                   = 7579, -- Ugh...
         YAZQUHL_CORSAIR_COULD         = 7580, -- Did you really think a corsair could defeat me? Ludicrous.
         YAZQUHL_ENGAGE                = 7581, -- No need for worry, corsairs... You will be a fitting sacrifice for the Empire!
@@ -45,19 +46,27 @@ zones[xi.zone.THE_ASHU_TALIF] =
         FOR_THE_BLACK_COFFIN          = 7596, -- For the Black Coffin!
         FOR_EPHRAMAD                  = 7597, -- For Ephramad!
         TROUBLESOME_SQUABS            = 7598, -- Troublesome squabs...
+        OBJECTIVE_COMPLETE            = 7600, -- Objective complete. You may return on the lifeboat.
+        BAG_FEELS_HEAVIER             = 7602, -- Your bag feels heavier...
     },
 
     mob =
     {
-        GESSHO              = GetFirstID('Gessho'),
-        ASHU_CREW_OFFSET    = GetFirstID('Ashu_Talif_Crew_mnk'),
-        ASHU_CAPTAIN_OFFSET = GetFirstID('Ashu_Talif_Captain'),
-        GOWAM               = GetFirstID('Gowam'),
-        YAZQUHL             = GetFirstID('Yazquhl'),
+        GESSHO               = GetFirstID('Gessho'),
+        ASHU_CREW_OFFSET     = GetFirstID('Ashu_Talif_Crew_mnk'),
+        ASHU_CAPTAIN_OFFSET  = GetFirstID('Ashu_Talif_Captain'),
+        GOWAM                = GetFirstID('Gowam'),
+        YAZQUHL              = GetFirstID('Yazquhl'),
+        SCOUTING_CREW_OFFSET = GetFirstID('Ashu_Talif_Crew'),
+        WATCH_IMP_OFFSET     = GetFirstID('Watch_Imp'),
+        SWIFTWINGED_GEKKO    = GetFirstID('Swiftwinged_Gekko'),
     },
 
     npc =
     {
+        GEKKO_LOCKBOX    = GetFirstID('Ancient_Lockbox'),
+        SCOUTING_LOCKBOX = GetFirstID('Ancient_Lockbox') + 30,
+        LIFEBOAT_GATE    = GetFirstID('_1o2'),
     },
 }
 

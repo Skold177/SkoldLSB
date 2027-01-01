@@ -100,6 +100,106 @@ templates:
       spawn:
         type: [scripted]
 
+  Ashu_Talif_Crew_scouting_mnk:
+    id:           5430
+    display_name: Ashu_Talif_Crew
+    species:      fomor
+    type:         [notorious, battlefield]
+    skill_list:   fomor_1
+    attributes:
+      combat:
+        skill: hand_to_hand
+        delay: 390
+      jobs: [mnk, mnk]
+      render:
+        look:
+          type:  misc
+          model: 1900
+        entity_flags: 131
+        model_size:     1
+        hitbox:        17
+      behaviors:
+        aggressive: true
+        links:      true
+      detects: [hearing]
+      spawn:
+        type: [scripted]
+
+  Ashu_Talif_Crew_scouting_rdm:
+    id:           5431
+    display_name: Ashu_Talif_Crew
+    species:      fomor
+    type:         [notorious, battlefield]
+    spells:
+      - protect_iv
+      - shell_iv
+      - stoneskin
+      - blink
+      - aquaveil
+      - haste
+      - enwater
+      - dia_ii
+      - diaga_ii
+      - bio_iii
+      - poison_ii
+      - paralyze
+      - slow
+      - blind
+      - bind
+      - gravity
+      - sleep
+      - sleep_ii
+      - dispel
+      - stone_iii
+      - water_iii
+      - aero_iii
+      - blizzard_iii
+      - thunder_iii
+    skill_list:   fomor_1
+    attributes:
+      combat:
+        skill: sword
+        delay: 240
+      jobs: [rdm, rdm]
+      render:
+        look:
+          type:  misc
+          model: 1899
+        entity_flags: 131
+        model_size:     1
+        hitbox:        17
+      behaviors:
+        aggressive: true
+        links:      true
+      detects: [hearing]
+      spawn:
+        type: [scripted]
+
+  Ashu_Talif_Crew_scouting_rng:
+    id:           263
+    display_name: Ashu_Talif_Crew
+    species:      fomor
+    type:         [notorious, battlefield]
+    skill_list:   fomor_1
+    attributes:
+      combat:
+        skill: dagger
+        delay: 240
+      jobs: [rng, rng]
+      render:
+        look:
+          type:  misc
+          model: 1898
+        entity_flags: 131
+        model_size:     1
+        hitbox:        17
+      behaviors:
+        aggressive: true
+        links:      true
+      detects: [hearing]
+      spawn:
+        type: [scripted]
+
   Ashu_Talif_Marine:
     id:         264
     species:    fomor
@@ -283,6 +383,7 @@ templates:
   Swiftwinged_Gekko:
     id:         3826
     species:    imp
+    type:       [notorious, battlefield]
     spell_list: imp
     skill_list: imp
     attributes:
@@ -293,6 +394,10 @@ templates:
         look:
           type:  standard
           model: 1726
+        entity_flags: 155
+        name_prefix:   32
+        model_size:     1
+        hitbox:        12
       behaviors:
         aggressive:     true
         links:          true
@@ -303,7 +408,8 @@ templates:
   Watch_Imp:
     id:         4305
     species:    imp
-    spell_list: imp
+    type:       [battlefield]
+    spell_list: default_no_buff
     skill_list: imp
     attributes:
       combat:
@@ -313,12 +419,19 @@ templates:
         look:
           type:  standard
           model: 1726
+        entity_flags: 133
+        model_size:     2
+        hitbox:        13
       behaviors:
         aggressive:     true
         links:          true
         true_detection: true
       spawn:
         type: [scripted]
+    loot:
+      drops:
+        - chance: very_rare
+          item:   imp_horn
 
   Windjammer_Imp:
     id:         4348
@@ -428,45 +541,100 @@ spawns:
     at:       [-3.000, -22.500, 15.000, 192]
     level:    [60, 60]
   17022990:
-    script: Ashu_Talif_Crew
+    script:   Ashu_Talif_Crew
+    template: Ashu_Talif_Crew_scouting_mnk
+    at:       [9.000, -22.500, 23.000, 131]
+    level:    [75, 75]
   17022991:
-    script: Ashu_Talif_Crew
+    script:   Ashu_Talif_Crew
+    template: Ashu_Talif_Crew_scouting_rdm
+    at:       [9.000, -22.500, 22.000, 131]
+    level:    [75, 75]
   17022992:
-    script: Ashu_Talif_Crew
+    script:   Ashu_Talif_Crew
+    template: Ashu_Talif_Crew_scouting_rng
+    at:       [9.000, -22.500, 21.000, 131]
+    level:    [75, 75]
   17022993:
-    script: Ashu_Talif_Crew
+    script:   Ashu_Talif_Crew
+    template: Ashu_Talif_Crew_scouting_mnk
+    at:       [9.000, -22.500, 20.000, 131]
+    level:    [75, 75]
   17022994:
-    script: Ashu_Talif_Crew
+    script:   Ashu_Talif_Crew
+    template: Ashu_Talif_Crew_scouting_rdm
+    at:       [9.000, -22.500, 19.000, 131]
+    level:    [75, 75]
   17022995:
-    script: Ashu_Talif_Crew
+    script:   Ashu_Talif_Crew
+    template: Ashu_Talif_Crew_scouting_rng
+    at:       [9.000, -22.500, 18.000, 131]
+    level:    [75, 75]
   17022996:
-    script: Ashu_Talif_Crew
+    script:   Ashu_Talif_Crew
+    template: Ashu_Talif_Crew_scouting_mnk
+    at:       [-9.000, -22.500, 23.000, 250]
+    level:    [75, 75]
   17022997:
-    script: Ashu_Talif_Crew
+    script:   Ashu_Talif_Crew
+    template: Ashu_Talif_Crew_scouting_rdm
+    at:       [-9.000, -22.500, 22.000, 250]
+    level:    [75, 75]
   17022998:
-    script: Ashu_Talif_Crew
+    script:   Ashu_Talif_Crew
+    template: Ashu_Talif_Crew_scouting_rng
+    at:       [-9.000, -22.500, 21.000, 250]
+    level:    [75, 75]
   17022999:
-    script: Ashu_Talif_Crew
+    script:   Ashu_Talif_Crew
+    template: Ashu_Talif_Crew_scouting_mnk
+    at:       [-9.000, -22.500, 20.000, 250]
+    level:    [75, 75]
   17023000:
-    script: Ashu_Talif_Crew
+    script:   Ashu_Talif_Crew
+    template: Ashu_Talif_Crew_scouting_rdm
+    at:       [-9.000, -22.500, 19.000, 250]
+    level:    [75, 75]
   17023001:
-    script: Ashu_Talif_Crew
+    script:   Ashu_Talif_Crew
+    template: Ashu_Talif_Crew_scouting_rng
+    at:       [-9.000, -22.500, 18.000, 250]
+    level:    [75, 75]
   17023002:
-    script: Ashu_Talif_Crew
+    script:   Ashu_Talif_Crew
+    template: Ashu_Talif_Crew_scouting_mnk
+    at:       [-4.200, -22.500, 13.000, 222]
+    level:    [75, 75]
   17023003:
-    script: Ashu_Talif_Crew
+    script:   Ashu_Talif_Crew
+    template: Ashu_Talif_Crew_scouting_rdm
+    at:       [-4.000, -22.500, 12.000, 214]
+    level:    [75, 75]
   17023004:
-    script: Ashu_Talif_Crew
+    script:   Ashu_Talif_Crew
+    template: Ashu_Talif_Crew_scouting_rng
+    at:       [-4.000, -22.500, 11.000, 214]
+    level:    [75, 75]
   17023005:
-    script: Watch_Imp
+    template: Watch_Imp
+    at:       [-6.600, -22.600, 11.200, 225]
+    level:    [70, 70]
   17023006:
-    script: Watch_Imp
+    template: Watch_Imp
+    at:       [-7.700, -22.500, 24.800, 33]
+    level:    [70, 70]
   17023007:
-    script: Watch_Imp
+    template: Watch_Imp
+    at:       [7.300, -22.500, 24.700, 94]
+    level:    [70, 70]
   17023008:
-    script: Watch_Imp
+    template: Watch_Imp
+    at:       [8.700, -22.500, 9.100, 166]
+    level:    [70, 70]
   17023009:
-    script: Swiftwinged_Gekko
+    template: Swiftwinged_Gekko
+    at:       [0.000, -22.500, 18.000, 57]
+    level:    [77, 77]
   17023011:
     script: Faluuya
   17023012:

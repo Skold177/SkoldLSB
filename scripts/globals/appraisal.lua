@@ -101,6 +101,7 @@ xi.appraisal.origin =
     NYZUL_JADED_JODY            = 188,
     NYZUL_MAIGHDEAN_UAINE       = 189,
 
+    SCOUTING_THE_ASHU_TALIF     = 190,
 }
 
 xi.appraisal.unappraisedItems =
@@ -350,6 +351,16 @@ xi.appraisal.appraisalItems =
             {
                 { 90, xi.item.BRONZE_KNIFE },
                 { 10, xi.item.BANO_DEL_SOL },
+            },
+        },
+
+        [xi.appraisal.origin.SCOUTING_THE_ASHU_TALIF] =
+        {
+            items =
+            {
+                { 50, xi.item.SPARK_DAGGER  },
+                { 40, xi.item.KYOFU         },
+                { 10, xi.item.MATRONS_KNIFE },
             },
         },
     },
@@ -1526,6 +1537,18 @@ xi.appraisal.appraisalItems =
                 { 10, xi.item.JET_SERAWEELS },
             },
         },
+
+        [xi.appraisal.origin.SCOUTING_THE_ASHU_TALIF] =
+        {
+            items =
+            {
+                { 20, xi.item.CONDENSER     },
+                { 20, xi.item.DYNAMO        },
+                { 20, xi.item.OPTIC_FIBER   },
+                { 20, xi.item.TRANQUILIZER  },
+                { 20, xi.item.TURBO_CHARGER },
+            },
+        },
     },
 }
 
@@ -1541,7 +1564,7 @@ xi.appraisal.appraiseItem = function(player, npc, trade, gil, appraisalCsid)
                 if appraisedItem ~= 0 and trade:confirmItem(tradedItem) then
                     player:confirmTrade()
                     player:delGil(gil)
-                    player:addTreasure(appraisedItem, npc)
+                    player:addTreasure(appraisedItem)
                     player:startEvent(appraisalCsid, 1, appraisedItem)
                 end
 

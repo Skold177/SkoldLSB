@@ -20,3 +20,18 @@ instances:
     mobs:
       - Gowam
       - Yazquhl
+
+  scouting_the_ashu_talif:
+    entrance:   arrapago_reef
+    time_limit: 30
+    start:      [11.560, -22.000, 4.940, 171]
+    mobs:
+      - Ashu_Talif_Crew
+      - Watch_Imp
+      - Swiftwinged_Gekko
+    npcs:
+      - Ancient_Lockbox: [17023010, 17023040]
+      - qm
+      - _1o0
+      - _1o1
+      - _1o2
