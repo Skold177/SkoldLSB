@@ -9,17 +9,6 @@ entity.onMobSpawn = function(mob)
     mob:setMobMod(xi.mobMod.MAGIC_COOL, 70)
 end
 
-entity.onMobEngage = function(mob, target)
-    local mobid = mob:getID()
-
-    for member = mobid-3, mobid + 4 do
-        local m = GetMobByID(member)
-        if m and m:getCurrentAction() == xi.action.category.ROAMING then
-            m:updateEnmity(target)
-        end
-    end
-end
-
 entity.onMobSpellChoose = function(mob, target, spellId)
     local spellList =
     {

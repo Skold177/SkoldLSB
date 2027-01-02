@@ -108,15 +108,6 @@ entity.onMobSpawn = function(mob)
 end
 
 entity.onMobEngage = function(mob, target)
-    local mobid = mob:getID()
-
-    for member = mobid-5, mobid + 2 do
-        local m = GetMobByID(member)
-        if m and m:getCurrentAction() == xi.action.category.ROAMING then
-            m:updateEnmity(target)
-        end
-    end
-
     mob:setLocalVar('nextWarpCheck', GetSystemTime() + 17)
     mob:setMobMod(xi.mobMod.NO_MOVE, 1)
 end

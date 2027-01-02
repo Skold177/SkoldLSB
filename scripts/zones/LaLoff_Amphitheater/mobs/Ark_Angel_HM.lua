@@ -34,15 +34,4 @@ entity.onMobSpawn = function(mob)
     })
 end
 
-entity.onMobEngage = function(mob, target)
-    local mobid = mob:getID()
-
-    for member = mobid, mobid + 7 do
-        local m = GetMobByID(member)
-        if m and m:getCurrentAction() == xi.action.category.ROAMING then
-            m:updateEnmity(target)
-        end
-    end
-end
-
 return entity

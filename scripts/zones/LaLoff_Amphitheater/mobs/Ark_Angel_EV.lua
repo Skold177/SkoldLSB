@@ -33,15 +33,6 @@ entity.onMobSpawn = function(mob)
 end
 
 entity.onMobEngage = function(mob, target)
-    local mobid = mob:getID()
-
-    for member = mobid-4, mobid + 3 do
-        local m = GetMobByID(member)
-        if m and m:getCurrentAction() == xi.action.category.ROAMING then
-            m:updateEnmity(target)
-        end
-    end
-
     mob:setLocalVar('shieldStrikeTime', GetSystemTime() + 17)
 end
 
