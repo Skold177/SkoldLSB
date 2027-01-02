@@ -146,4 +146,5 @@ xi.animationString =
 
     -- QM animations
     SHIMMER                   = 'efon',
+    SHIMMER_FADE              = 'efof',
 }
